@@ -2,6 +2,9 @@
 
 A beautiful AI assistant application with light blue neon UI, powered by OpenAI.
 
+<img width="1919" height="888" alt="Screenshot 2025-11-05 000021" src="https://github.com/user-attachments/assets/014e9299-408a-43e1-a400-69c2f66ad4d5" />
+
+
 ## Setup Instructions
 
 ### 1. Install Dependencies
